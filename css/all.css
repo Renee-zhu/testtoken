@@ -4,3 +4,8 @@ p{
     font-size: 20px;
     border: 1px solid black;
 }
+.box{
+    width: 150px;
+    height: 150px;
+    background: blueviolet;
+}
